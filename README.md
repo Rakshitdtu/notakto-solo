@@ -1,1 +1,1 @@
-# notakto-solo
+# notakto-solo server
